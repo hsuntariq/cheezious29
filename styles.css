@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.n-right, .n-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+
+.search-bar {
+    display: flex;
+    background-color: rgb(234, 234, 234);
+    padding: 0.6rem;
+    border-radius: 5px;
+    gap: 1rem;
+}
+
+.search {
+    background-color: transparent;
+    border: none;
+    outline: 0;
+}
+
+
+.address {
+    background-color: rgb(234, 234, 234);
+    padding: 0.6rem;
+    border-radius: 5px;
+    gap: 1rem;
+    display: flex;
+}
+
+.address input {
+    border: none;
+    outline: 0;
+    background-color: transparent;
+}
+
+/* ye login button aur cart button ha */
+.cart, .login {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #f6c729;
+    padding: 0.7rem 1rem;
+    border-radius: 5px;
+
+}
+
+.menu-icon {
+    font-size: 2rem;
+}
+
+.hero-section {
+    background-image: url('https://cheezious.com/_next/image?url=https%3A%2F%2Fs3-ap-southeast-1.amazonaws.com%2Fprod-cheezious-content%2Fbanners%2Fwebsite%2F1779555839100-Cheezious%20-%20Bahria%20Town%20KV%20Web%20Banner%20copy.jpg.jpeg&w=3840&q=75');
+    height: 70vh;
+    background-size: 100% 100%;
+}
+
+
+.explore {
+    width: 60%;
+    margin: auto;
+    padding: 2rem;
+}
+
+
+.e-bottom {
+    display: flex;
+    gap: 2rem;
+}
+
+.e-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+
+.e-card {
+    border: 2px solid #f6c729;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding: 1rem;
+}
+
+.view-all {
+    color: orangered;
+}
+
+.flavours {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.color-line {
+    height: 50px;
+    background-color: orangered;
+}
+
+.mobile {
+
+    background-image: url('https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmobileapp.136ee6c2.png&w=3840&q=75');
+    height: 60vh;
+    background-size: 100% 100%;
+    width: 60%;
+    margin: 2rem auto;
+    position: relative;
+}
+
+.content {
+    position: absolute;
+    bottom: 30%;
+    right: 0;
+}
+
+.content p {
+    margin: 1rem 0;
+}
+
+.blogs {
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto;
+}
+
+.form-section {
+    background-image: url('https://cheezious.com/_next/static/media/offer.1a1809b0.svg');
+    height: 80vh;
+    margin-top: 3rem;
+    background-size: cover;
+    position: relative;
+}
+
+.f-content h2 {
+    color: orangered;
+    font-size: 2rem;
+}
+
+.f-content p {
+    font-size: 1.5rem;
+}
+
+.f-content input {
+    padding: 1rem;
+    width: 100%;
+    border: 1px solid lightgray;
+    outline: 0;
+    border-radius: 10px;
+}
+
+.subscribe {
+    padding: 0.7rem 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    background: linear-gradient(to right, yellow, orange);
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+.subscribe:hover {
+    background: gray;
+    color: white;
+}
+
+
+
+.footer {
+    padding: 2rem;
+    text-align: center;
+}
+
+
+
+.f-content {
+    position: absolute;
+    top: 30%;
+    left: 20%;
+}
+
+.order {
+    padding: 0.8rem 1rem;
+    border: none;
+    position: fixed;
+    bottom: 5%;
+    right: 2%;
+    z-index: 333;
+    border-radius: 5px;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+}
+
+.e-bottom {
+    position: relative;
+}
+
+
+
+
+.arrow-icons {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.arrow-icons:hover {
+    background-color: orangered;
+    color: white;
+}
+
+.right {
+    right: -20px;
+    transform: translateY(-50%);
+    top: 50%;
+}
+
+.left {
+    left: -20px;
+    transform: translateY(-50%);
+    top: 50%;
+}
